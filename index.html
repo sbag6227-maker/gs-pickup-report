@@ -206,6 +206,7 @@ pre.spec{white-space:pre-wrap;font:12.7px/1.75 "IBM Plex Sans KR",monospace;back
 <tr><td data-l="선택"><b>게시판 대신 자동 집계</b></td><td data-l="버린 대안">입고 요청 게시판</td><td data-l="이유">로그인해서 글 쓰는 건 귀찮다. 재고 위험이 줄면 점주 발주가 는다 (세븐일레븐 마감할인 후 발주 21.8%↑, 폐기 6.4%↓ [18])</td></tr>
 <tr><td data-l="선택"><b>금전은 사람이 확정</b></td><td data-l="버린 대안">AI가 취소·환불·재결제까지</td><td data-l="이유">잘못되면 책임이 불분명하다. 결제는 이용자 승인, 매장 측 환불은 매장 담당자 승인</td></tr>
 </tbody></table></div>
+<p class="note fb" style="margin:10px 0 4px"><b>[한계]</b> 한 이용자가 여러 개를 동시에 가홀딩해 다른 손님의 구매를 막을 수 있다. 팀 관찰(여러 계정으로 같은 재고를 장바구니에 담아 봄)에서 확인한 위험이지만, 이번 범위에서는 1인 수량 제한 규칙을 설계하지 않았다. 가홀딩 시간을 5분으로 짧게 둔 것으로 영향을 줄였다.</p>
 <h3>요구가 어디서 충족되고 무엇이 좋아지나</h3>
 <div class="scroll"><table class="stack2"><thead><tr><th>이용자의 요구</th><th>충족하는 기능</th><th>충족 단계</th><th>기대 효과</th></tr></thead><tbody>
 <tr><td data-l="요구">가서 없으면 안 된다</td><td data-l="기능">FR-01, 02, 05, 06</td><td data-l="단계">승인 시점 재조회·가홀딩 (2.1)</td><td data-l="효과">결제 후 현장 품절 취소 감소 (기준값을 먼저 재고 비교, NFR-08)</td></tr>
